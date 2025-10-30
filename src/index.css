@@ -1,0 +1,58 @@
+.section-label {
+  font-size: 18px;       
+  font-weight: 700;
+  opacity: 0.9;
+}
+
+.unit-label {
+  font-size: 14px;        
+  opacity: 0.85;
+}
+
+
+.wheel-picker .wheel-item {
+  font-size: 18px;        
+  opacity: 0.45;
+  transition: font-size 0.2s ease, opacity 0.2s ease, font-weight 0.2s ease;
+}
+
+.wheel-picker .wheel-item.selected {
+  font-size: 28px;     
+  font-weight: 800;
+  opacity: 1;
+
+  position: relative;
+  z-index: 2;                
+  background: #0e0f10;     
+  padding: 0 10px;          
+  border-radius: 6px;        
+}
+
+.rmp-indicator,
+.rmp-indicator::before,
+.rmp-indicator::after {
+  display: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+
+.rmp-mask,
+.rmp-mask-top,
+.rmp-mask-bottom {
+  background: none !important;
+  box-shadow: none !important;
+}
+
+.rmp-container::before,
+.rmp-container::after,
+.rmp-picker::before,
+.rmp-picker::after,
+.rmp-wheel::before,
+.rmp-wheel::after {
+  content: none !important;
+  display: none !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
